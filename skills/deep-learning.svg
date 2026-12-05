@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <g stroke="#7c3aed" stroke-width="1.6" opacity="0.55">
+    <line x1="14" y1="20" x2="40" y2="14"/><line x1="14" y1="20" x2="40" y2="40"/><line x1="14" y1="20" x2="40" y2="66"/>
+    <line x1="14" y1="40" x2="40" y2="14"/><line x1="14" y1="40" x2="40" y2="40"/><line x1="14" y1="40" x2="40" y2="66"/>
+    <line x1="14" y1="60" x2="40" y2="14"/><line x1="14" y1="60" x2="40" y2="40"/><line x1="14" y1="60" x2="40" y2="66"/>
+    <line x1="40" y1="14" x2="66" y2="28"/><line x1="40" y1="40" x2="66" y2="28"/><line x1="40" y1="66" x2="66" y2="28"/>
+    <line x1="40" y1="14" x2="66" y2="52"/><line x1="40" y1="40" x2="66" y2="52"/><line x1="40" y1="66" x2="66" y2="52"/>
+  </g>
+  <g fill="#ffffff" stroke-width="3">
+    <circle cx="14" cy="20" r="6" stroke="#2563eb"/><circle cx="14" cy="40" r="6" stroke="#2563eb"/><circle cx="14" cy="60" r="6" stroke="#2563eb"/>
+    <circle cx="40" cy="14" r="6" stroke="#7c3aed"/><circle cx="40" cy="40" r="6" stroke="#7c3aed"/><circle cx="40" cy="66" r="6" stroke="#7c3aed"/>
+    <circle cx="66" cy="28" r="6" stroke="#db2777"/><circle cx="66" cy="52" r="6" stroke="#db2777"/>
+  </g>
+</svg>

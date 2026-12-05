@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="0.55" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#db2777"/>
+    </linearGradient>
+  </defs>
+  <!-- chip -->
+  <rect x="18" y="18" width="44" height="44" rx="9" fill="none" stroke="url(#g)" stroke-width="4"/>
+  <g stroke="url(#g)" stroke-width="4" stroke-linecap="round">
+    <line x1="30" y1="8" x2="30" y2="16"/><line x1="40" y1="8" x2="40" y2="16"/><line x1="50" y1="8" x2="50" y2="16"/>
+    <line x1="30" y1="64" x2="30" y2="72"/><line x1="40" y1="64" x2="40" y2="72"/><line x1="50" y1="64" x2="50" y2="72"/>
+    <line x1="8" y1="30" x2="16" y2="30"/><line x1="8" y1="40" x2="16" y2="40"/><line x1="8" y1="50" x2="16" y2="50"/>
+    <line x1="64" y1="30" x2="72" y2="30"/><line x1="64" y1="40" x2="72" y2="40"/><line x1="64" y1="50" x2="72" y2="50"/>
+  </g>
+  <!-- sparkle -->
+  <path d="M40 26 C41.5 35 45 38.5 54 40 C45 41.5 41.5 45 40 54 C38.5 45 35 41.5 26 40 C35 38.5 38.5 35 40 26 Z" fill="url(#g)"/>
+</svg>
